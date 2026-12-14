@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Michelino Barber Shop — Villacidro · bozza non ufficiale</title>
+<meta name="description" content="Bozza non ufficiale preparata da Mockly per Michelino Barber Shop, barbiere a Villacidro. Taglio uomo e bambino, rasatura e modellatura barba, solo su appuntamento.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0f14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c0f14'/%3E%3Cpath d='M8 25 12 8l4 11 4-11 4 17' fill='none' stroke='%23c7a97c' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bodonimoda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<div class="bozza" role="note">Bozza non ufficiale preparata da Mockly: non è il sito ufficiale di Michelino Barber Shop</div>
+
+<!-- Il palco è alto N quadri: scorrendo si gira il palo e si cambia scena (vedi design-system/MASTER.md) -->
+<div class="palco" id="palco">
+<div class="quadro">
+
+  <aside class="palo" aria-hidden="true">
+    <div class="palo__fusto"></div>
+    <img class="palo__segno" src="foto/logo-sabbia.webp" alt="" width="64" height="64">
+  </aside>
+
+  <div class="area">
+
+    <header class="barra">
+      <a class="barra__marchio" href="#in-cima" data-scena="0">Michelino<span class="barra__sub"> Barber Shop</span></a>
+      <nav class="barra__nav" aria-label="Scene del sito">
+        <a href="#servizi" data-scena="1">Servizi</a>
+        <a href="#lavori" data-scena="2">Lavori</a>
+        <a href="#orari" data-scena="3">Orari</a>
+        <a href="#contatti" data-scena="4">Contatti</a>
+      </nav>
+      <a class="tasto tasto--piccolo" href="tel:+393462179892">Chiama</a>
+    </header>
+
+    <main id="contenuto" class="scene">
+
+      <!-- ===== 1 · MICHELINO (schiuma) ===== -->
+      <section class="scena s0" id="in-cima" aria-labelledby="titolo" data-scena="0" data-tono="chiaro">
+        <figure class="s0__foto duo duo--rosso">
+          <img src="foto/p11.webp" width="1100" height="993" alt="Barbiere con occhiali e tatuaggi al lavoro nel negozio, sotto il soffitto di luci a forma di esagono" fetchpriority="high">
+        </figure>
+        <div class="s0__testo">
+          <p class="s0__lead">Taglio uomo e bambino.<br>Rasatura e modellatura barba.</p>
+          <p class="s0__app"><span class="luce luce--fissa" aria-hidden="true"></span>Solo su appuntamento</p>
+          <div class="azioni">
+            <a class="tasto" href="tel:+393462179892">Chiama il 346 217 9892</a>
+            <!-- WhatsApp NON VERIFICATO: il numero potrebbe non avere WhatsApp (vedi DA-CONFERMARE.md) -->
+            <a class="tasto tasto--vuoto" href="https://wa.me/393462179892" rel="noopener">WhatsApp</a>
+          </div>
+          <p class="stato" data-stato aria-live="polite"></p>
+        </div>
+        <h1 id="titolo" class="s0__titolo">
+          <span class="nome">Michelino</span>
+          <span class="sotto">Barber Shop · Villacidro</span>
+        </h1>
+        <p class="indizio" aria-hidden="true">Scorri: il palo gira <svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></p>
+      </section>
+
+      <!-- ===== 2 · SERVIZI (blu) ===== -->
+      <section class="scena s1" id="servizi" aria-labelledby="t-servizi" data-scena="1" data-tono="scuro">
+        <h2 id="t-servizi" class="titolo">Taglio, bambini, <em>barba.</em></h2>
+        <ol class="servizi">
+          <li class="servizio" data-rivela>
+            <div class="servizio__testo">
+              <h3>Taglio uomo</h3>
+              <p>Solo su appuntamento.</p>
+            </div>
+            <figure class="duo duo--ossa" data-rade>
+              <img src="foto/t-sfumatura.webp" width="1000" height="764" loading="lazy" alt="Dettaglio di un taglio corto con sfumatura sulla tempia e dietro l'orecchio">
+            </figure>
+          </li>
+          <li class="servizio" data-rivela>
+            <div class="servizio__testo">
+              <h3>Taglio bambino</h3>
+              <p>Adatto ai bambini.</p>
+            </div>
+            <figure class="duo duo--ossa" data-rade>
+              <img src="foto/t-frangia.webp" width="1000" height="740" loading="lazy" alt="Il palo da barbiere e la lampada del negozio sopra una frangia corta">
+            </figure>
+          </li>
+          <li class="servizio" data-rivela>
+            <div class="servizio__testo">
+              <h3>Rasatura e modellatura barba</h3>
+              <p>Solo su appuntamento.</p>
+            </div>
+            <figure class="duo duo--ossa" data-rade>
+              <img src="foto/t-barba.webp" width="1000" height="572" loading="lazy" alt="Barba folta e curata, dal labbro al collo">
+            </figure>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ===== 3 · LAVORI (inchiostro) ===== -->
+      <section class="scena s2" id="lavori" aria-labelledby="t-lavori" data-scena="2" data-tono="scuro">
+        <h2 id="t-lavori" class="titolo titolo--gigante">Tagli <em>recenti</em></h2>
+        <div class="mosaico">
+          <figure class="duo duo--sabbia mosaico__a" data-rade>
+            <img src="foto/t-nuca.webp" width="885" height="892" loading="lazy" alt="Capelli mossi e folti sulla nuca, con sfumatura alta dietro l'orecchio">
+          </figure>
+          <figure class="duo duo--sabbia mosaico__b" data-rade>
+            <img src="foto/t-palo.webp" width="1000" height="649" loading="lazy" alt="Un ciuffo schiarito e, in alto, il palo da barbiere acceso con la lampada del negozio">
+          </figure>
+          <figure class="duo duo--sabbia mosaico__c" data-rade>
+            <img src="foto/t-ciuffo.webp" width="986" height="720" loading="lazy" alt="Ciuffo spettinato con frangia corta e sfumatura bassa">
+          </figure>
+          <a class="link mosaico__ig" href="https://www.instagram.com/michelino_barbershop/" rel="noopener">Tutti i lavori su Instagram <svg class="link__freccia" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </section>
+
+      <!-- ===== 4 · ORARI (rosso) ===== -->
+      <section class="scena s3" id="orari" aria-labelledby="t-orari" data-scena="3" data-tono="scuro">
+        <div class="s3__intro">
+          <h2 id="t-orari" class="titolo">Orari <em>di apertura</em></h2>
+          <p class="s3__nota">Si lavora <strong>solo su appuntamento</strong>: chiama, scrivi o prenota con l'app.</p>
+          <p class="stato stato--grande" data-stato-lungo aria-live="polite"></p>
+        </div>
+
+        <div class="righello">
+          <div class="righello__assi" aria-hidden="true">
+            <span>8</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span>
+          </div>
+          <ul class="righello__giorni">
+            <li data-giorno="1" data-fasce="">
+              <span class="g">Lunedì</span>
+              <span class="pista" aria-hidden="true"></span>
+              <span class="o">Chiuso</span>
+            </li>
+            <li data-giorno="2" data-fasce="9-13,15-20">
+              <span class="g">Martedì</span>
+              <span class="pista" aria-hidden="true"><i style="--a:1;--b:5"></i><i style="--a:7;--b:12"></i></span>
+              <span class="o">9–13 · 15–20</span>
+            </li>
+            <li data-giorno="3" data-fasce="9-13,15-20">
+              <span class="g">Mercoledì</span>
+              <span class="pista" aria-hidden="true"><i style="--a:1;--b:5"></i><i style="--a:7;--b:12"></i></span>
+              <span class="o">9–13 · 15–20</span>
+            </li>
+            <li data-giorno="4" data-fasce="9-13,15-20">
+              <span class="g">Giovedì</span>
+              <span class="pista" aria-hidden="true"><i style="--a:1;--b:5"></i><i style="--a:7;--b:12"></i></span>
+              <span class="o">9–13 · 15–20</span>
+            </li>
+            <li data-giorno="5" data-fasce="9-13,15-20">
+              <span class="g">Venerdì</span>
+              <span class="pista" aria-hidden="true"><i style="--a:1;--b:5"></i><i style="--a:7;--b:12"></i></span>
+              <span class="o">9–13 · 15–20</span>
+            </li>
+            <li data-giorno="6" data-fasce="9-18">
+              <span class="g">Sabato</span>
+              <span class="pista" aria-hidden="true"><i style="--a:1;--b:10"></i></span>
+              <span class="o">9–18</span>
+            </li>
+            <li data-giorno="0" data-fasce="">
+              <span class="g">Domenica</span>
+              <span class="pista" aria-hidden="true"></span>
+              <span class="o">Chiuso</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== 5 · CONTATTI (schiuma) ===== -->
+      <section class="scena s4" id="contatti" aria-labelledby="t-contatti" data-scena="4" data-tono="chiaro">
+        <h2 id="t-contatti" class="titolo">Un appuntamento, <em>tre modi.</em></h2>
+
+        <ul class="modi">
+          <li>
+            <a class="modo modo--numero" href="tel:+393462179892">
+              <span class="modo__nome">Chiama</span>
+              <span class="modo__dato">346 217 9892</span>
+            </a>
+          </li>
+          <li>
+            <!-- WhatsApp NON VERIFICATO (vedi DA-CONFERMARE.md) -->
+            <a class="modo" href="https://wa.me/393462179892" rel="noopener">
+              <span class="modo__nome">WhatsApp</span>
+              <span class="modo__dato">346 217 9892</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </li>
+          <li>
+            <div class="modo modo--testo">
+              <span class="modo__nome">BarberApp</span>
+              <span class="modo__dato">Cerca «Michelino Barbershop» nell'app, su App Store e Google Play</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="dove">
+          <address>
+            <strong>Michelino Barber Shop</strong>
+            Via Nazionale 102<br>09039 Villacidro (VS)
+          </address>
+          <a class="tasto tasto--scuro" href="https://www.google.com/maps/dir/?api=1&amp;destination=39.4593706,8.7436211" rel="noopener">Indicazioni su Google Maps</a>
+          <a class="link link--scuro" href="https://www.instagram.com/michelino_barbershop/" rel="noopener">Instagram @michelino_barbershop <svg class="link__freccia" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </section>
+
+      <span class="lama" aria-hidden="true"></span>
+    </main>
+  </div>
+</div>
+</div>
+
+<footer class="piede">
+  <div class="palo-piede" aria-hidden="true"></div>
+  <p>Bozza non ufficiale preparata da <strong>Mockly</strong> — non è il sito ufficiale di Michelino Barber Shop. Foto e logo dal profilo Instagram dell'attività, in attesa di permesso.</p>
+</footer>
+
+<div class="fissa">
+  <a class="tasto" href="tel:+393462179892">Chiama</a>
+  <a class="tasto tasto--vuoto" href="https://wa.me/393462179892" rel="noopener">WhatsApp</a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
